@@ -23,7 +23,7 @@ import org.springframework.web.bind.annotation.PutMapping;
 
 
 
-@CrossOrigin(origins = "https://ems-mocha-omega.vercel.app/employees")
+@CrossOrigin(origins = "https://ems-mocha-omega.vercel.app")
 @AllArgsConstructor
 @RestController
 @RequestMapping("/api/employees")

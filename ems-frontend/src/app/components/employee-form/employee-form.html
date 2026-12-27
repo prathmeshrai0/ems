@@ -1,0 +1,42 @@
+<div class="container mt-4">
+
+  <h2>{{ isEditMode ? 'Update Employee' : 'Add Employee' }}</h2>
+
+  <form [formGroup]="employeeForm" (ngSubmit)="onSubmit()">
+
+    <div class="mb-3">
+      <label>First Name</label>
+      <input
+        type="text"
+        class="form-control"
+        formControlName="firstName">
+    </div>
+
+    <div class="mb-3">
+      <label>Last Name</label>
+      <input
+        type="text"
+        class="form-control"
+        formControlName="lastName">
+    </div>
+
+    <div class="mb-3">
+      <label>Email</label>
+      <input
+        type="email"
+        class="form-control"
+        formControlName="email">
+    </div>
+
+    <button
+      type="submit"
+      class="btn btn-success"
+      [disabled]="employeeForm.invalid">
+
+      {{ isEditMode ? 'Update' : 'Save' }}
+
+    </button>
+
+  </form>
+
+</div>

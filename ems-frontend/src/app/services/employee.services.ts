@@ -8,7 +8,7 @@ import { Employee } from '../models/employee';
 })
 export class EmployeeService {
 
-  private baseURL = 'http://localhost:8080/api/employees';
+  private baseURL = 'https://ems-6a2o.onrender.com/api/employees';
 
   constructor(private http: HttpClient) { }
 
